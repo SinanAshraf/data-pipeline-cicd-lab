@@ -18,20 +18,19 @@ env:
 #
 # YOUR CODE HERE:
 on:
-  # Add your trigger configuration here
-  # Use this structure:
-  # push:
-  #   branches: [main]
-  #   paths-ignore:
-  #     - '**.md'
-  #     - 'README*'
-  #     - 'docs/**'
-  # pull_request:
-  #   branches: [main]  
-  #   paths-ignore:
-  #     - '**.md'
-  #     - 'README*'
-  #     - 'docs/**'
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'README*'
+      - 'docs/**'
+
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'README*'
+      - 'docs/**'
 
 jobs:
   # PROVIDED CODE - DO NOT MODIFY  
